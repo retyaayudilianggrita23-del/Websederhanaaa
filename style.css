@@ -1,0 +1,522 @@
+
+/* =================================
+   RESET DAN DASAR WEBSITE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf7;
+    color: #49352e;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* =================================
+   LOGIN DAN REGISTER
+================================= */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #fce4e9, #fffaf7);
+}
+
+.auth-box {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.auth-logo {
+    text-align: center;
+    color: #56372d;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+.auth-logo span {
+    color: #e58b9b;
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-box > p {
+    text-align: center;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    border-color: #e58b9b;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    background: #e58b9b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    background: #d76e84;
+}
+
+.auth-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.auth-switch button {
+    background: none;
+    border: none;
+    color: #d76e84;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #56372d;
+    font-size: 27px;
+}
+
+.logo span {
+    color: #e58b9b;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #49352e;
+    font-weight: bold;
+}
+
+.nav-menu a:hover {
+    color: #e58b9b;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#user-email {
+    font-size: 13px;
+    color: #56372d;
+    max-width: 150px;
+    overflow-wrap: anywhere;
+}
+
+.logout-btn {
+    background: #56372d;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cart-button {
+    border: none;
+    background: #e58b9b;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#cart-count {
+    background: white;
+    color: #d76e84;
+    padding: 3px 7px;
+    border-radius: 50%;
+}
+
+/* =================================
+   HERO
+================================= */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(55,30,24,.75),
+            rgba(55,30,24,.1)
+        ),
+        url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1600")
+        center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e58b9b;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #d76e84;
+}
+
+/* =================================
+   PRODUK CAKE
+================================= */
+
+.produk {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.produk h2,
+.tentang h2,
+.kontak h2 {
+    font-size: 32px;
+    color: #56372d;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #df788b;
+    font-weight: bold;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.add-btn {
+    background: #e58b9b;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #d76e84;
+}
+
+/* =================================
+   TENTANG KAMI
+================================= */
+
+.tentang {
+    background: #fce8e8;
+    padding: 65px 12%;
+    text-align: center;
+}
+
+.tentang p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* =================================
+   KONTAK
+================================= */
+
+.kontak {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.kontak p {
+    margin-top: 12px;
+}
+
+/* =================================
+   KERANJANG BELANJA
+================================= */
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 380px;
+    max-width: 100%;
+    height: 100%;
+    background: white;
+    z-index: 200;
+    padding: 25px;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    overflow-y: auto;
+}
+
+.cart-panel.active {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.close-btn {
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.empty {
+    text-align: center;
+    margin-top: 35px;
+    color: #888;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.cart-item p {
+    color: #d76e84;
+    font-size: 13px;
+}
+
+.remove-btn {
+    background: #e85b5b;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-footer {
+    margin-top: 25px;
+}
+
+.cart-footer h3 {
+    margin-bottom: 20px;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 14px;
+    background: #e58b9b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #56372d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* =================================
+   RESPONSIVE MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #user-email {
+        max-width: 100%;
+    }
+
+    .auth-box {
+        padding: 30px 22px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+}

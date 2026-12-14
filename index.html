@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Cake - Toko Kue Online</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- LOGIN DAN REGISTER -->
+    <section class="auth-container" id="auth-container">
+        <div class="auth-box">
+            <h1 class="auth-logo">Sweet<span>Cake.</span></h1>
+            <h2 id="auth-title">Login</h2>
+            <p id="auth-description">Silakan masuk ke akun Anda</p>
+
+            <form id="auth-form">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Masukkan email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Masukkan password"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="auth-submit" class="auth-btn">
+                    Login
+                </button>
+            </form>
+
+            <p id="auth-message" class="auth-message"></p>
+
+            <p class="auth-switch">
+                <span id="switch-text">Belum punya akun?</span>
+                <button type="button" id="switch-auth">
+                    Daftar sekarang
+                </button>
+            </p>
+        </div>
+    </section>
+
+    <!-- WEBSITE UTAMA -->
+    <main id="app-content" hidden>
+
+        <!-- NAVBAR -->
+        <header>
+            <nav class="navbar">
+                <h2 class="logo">Sweet<span>Cake.</span></h2>
+
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+
+                <div class="user-menu">
+                    <span id="user-email"></span>
+                    <button class="logout-btn" onclick="logout()">
+                        Logout
+                    </button>
+                    <button class="cart-button" onclick="toggleCart()">
+                        🛒 Keranjang
+                        <span id="cart-count">0</span>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Kue Lezat Untuk<br>Setiap Momen</h1>
+                <p>
+                    Nikmati berbagai pilihan cake yang lembut,
+                    manis, dan dibuat dengan bahan berkualitas.
+                </p>
+                <a href="#produk" class="btn">Belanja Sekarang</a>
+            </div>
+        </section>
+
+        <!-- PRODUK -->
+        <section class="produk" id="produk">
+            <h2>Produk Cake Kami</h2>
+            <p class="subtitle">Pilih cake favoritmu sekarang!</p>
+            <div class="product-container" id="product-list"></div>
+        </section>
+
+        <!-- TENTANG -->
+        <section class="tentang" id="tentang">
+            <h2>Tentang Sweet Cake</h2>
+            <p>
+                Sweet Cake merupakan toko kue online yang menyediakan
+                berbagai macam cake dengan rasa lezat, tampilan menarik,
+                dan harga terjangkau. Kami selalu mengutamakan kualitas
+                dan kepuasan pelanggan.
+            </p>
+        </section>
+
+        <!-- KONTAK -->
+        <section class="kontak" id="kontak">
+            <h2>Hubungi Kami</h2>
+            <p>Ingin memesan cake? Silakan hubungi toko kami.</p>
+            <p>Email: sweetcake@gmail.com</p>
+            <p>Telepon: 0812-3456-7890</p>
+        </section>
+
+        <!-- KERANJANG -->
+        <div class="cart-panel" id="cart-panel">
+            <div class="cart-header">
+                <h2>Keranjang Belanja</h2>
+                <button onclick="toggleCart()" class="close-btn">×</button>
+            </div>
+
+            <div id="cart-items">
+                <p class="empty">Keranjang masih kosong.</p>
+            </div>
+
+            <div class="cart-footer">
+                <h3>Total: <span id="cart-total">Rp 0</span></h3>
+                <button class="checkout-btn" onclick="checkout()">
+                    Checkout
+                </button>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 Sweet Cake. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <!-- SUPABASE JAVASCRIPT CLIENT -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- JAVASCRIPT PROJECT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
